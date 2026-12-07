@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ian Christos | Creative Designer</title>
+
+    <meta
+        name="description"
+        content="Hi, I'm Ian Christos, a UI & UX designer based in Dublin. Mobile and Responsive Web Design, eCommerce Websites, Branding and Logo Design."
+    >
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-stone-50 text-stone-800 font-sans antialiased;
+            }
+
+            h1 {
+                @apply text-4xl md:text-5xl font-bold tracking-tight text-stone-900 mb-4;
+            }
+
+            h2 {
+                @apply text-xl md:text-2xl font-medium text-stone-500 mb-6;
+            }
+
+            h3 {
+                @apply text-xl font-semibold text-stone-900 mb-5;
+            }
+
+            p {
+                @apply leading-relaxed;
+            }
+
+            a {
+                @apply no-underline;
+            }
+        }
+
+        .project-link {
+            @apply block bg-white border border-stone-200 rounded-lg
+                   px-5 py-4 text-stone-700 font-medium
+                   transition-all duration-300;
+        }
+
+        .project-link:hover {
+            @apply border-stone-400 bg-stone-100
+                   translate-x-1 text-stone-950;
+        }
+    </style>
+
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="assets/img/favicons/apple-touch-icon.png">
+
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="assets/img/favicons/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16"
+        href="assets/img/favicons/favicon-16x16.png">
+
+    <link rel="manifest"
+        href="assets/img/favicons/site.webmanifest">
+</head>
+
+<body class="min-h-screen flex flex-col">
+
+    <main class="w-full max-w-3xl mx-auto px-6 py-16 md:py-24">
+
+        <!-- Introduction -->
+        <header class="mb-14 border-b border-stone-200 pb-10">
+
+            <p class="text-sm uppercase tracking-[0.2em] text-stone-500 mb-5">
+                Portfolio · Dublin, Ireland
+            </p>
+
+            <h1>Hi, I'm Ian Christos</h1>
+
+            <h2>Web / UI Designer</h2>
+
+            <p class="text-stone-600 max-w-xl text-base">
+                I created this website to showcase some of my recent
+                web design work.
+            </p>
+
+        </header>
+
+        <!-- Sample Pages -->
+        <section>
+
+            <div class="mb-6">
+                <p class="text-sm uppercase tracking-[0.15em] text-stone-500 mb-2">
+                    Selected Work
+                </p>
+
+                <h3>Sample Web Pages</h3>
+            </div>
+
+            <div class="space-y-3">
+
+                <a class="project-link"
+                   href="exercises/page-1.html">
+                    <div class="flex items-center justify-between">
+                        <span>A Tale of Two Cities</span>
+                        <span class="text-stone-400">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-link"
+                   href="exercises/page-2.html">
+                    <div class="flex items-center justify-between">
+                        <span>Purple Rain</span>
+                        <span class="text-stone-400">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-link"
+                   href="exercises/page-3.html">
+                    <div class="flex items-center justify-between">
+                        <span>Web Page with Sections</span>
+                        <span class="text-stone-400">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-link"
+                   href="exercises/page-4.html">
+                    <div class="flex items-center justify-between">
+                        <span>Vincent van Gogh</span>
+                        <span class="text-stone-400">↗</span>
+                    </div>
+                </a>
+
+                <a class="project-link"
+                   href="exercises/page-5.html">
+                    <div class="flex items-center justify-between">
+                        <span>Irish Tourism</span>
+                        <span class="text-stone-400">↗</span>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-16 pt-6 border-t border-stone-200">
+
+            <p class="text-sm text-stone-500">
+                © 2026 Ian Christos. All rights reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
