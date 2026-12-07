@@ -1,0 +1,1731 @@
+<!DOCTYPE html>
+<!-- saved from url=(0065)https://www.munnelly.com/dorset/projects-ui/project-store/sample/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ian Christos 83220 | Amazon Affiliate Book Store</title>
+	<meta name="description" content="A selection of hand-picked quality books from Amazon to enhance your web design, web development, and digital business skills.">
+    
+    <!-- Link to Tailwind CSS CDN -->
+    <script src="./index_files/browser@4"></script><style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --color-amber-100: oklch(96.2% 0.059 95.617);
+    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-sky-100: oklch(95.1% 0.026 236.824);
+    --color-sky-300: oklch(82.8% 0.111 230.318);
+    --color-sky-500: oklch(68.5% 0.169 237.323);
+    --color-sky-900: oklch(39.1% 0.09 240.876);
+    --color-sky-950: oklch(29.3% 0.066 243.157);
+    --color-slate-200: oklch(92.9% 0.013 255.508);
+    --color-slate-300: oklch(86.9% 0.022 252.894);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-5xl: 64rem;
+    --container-6xl: 72rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
+    --text-8xl: 6rem;
+    --text-8xl--line-height: 1;
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --tracking-tight: -0.025em;
+    --leading-tight: 1.25;
+    --leading-snug: 1.375;
+    --leading-normal: 1.5;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .bg-amber-200 {
+    background-color: var(--color-amber-200);
+  }
+  .bg-sky-300 {
+    background-color: var(--color-sky-300);
+  }
+  .bg-sky-950 {
+    background-color: var(--color-sky-950);
+  }
+  .bg-slate-900 {
+    background-color: var(--color-slate-900);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .tracking-\[-0\.025em\] {
+    --tw-tracking: -0.025em;
+    letter-spacing: -0.025em;
+  }
+  .tracking-\[-0\.050em\] {
+    --tw-tracking: -0.050em;
+    letter-spacing: -0.050em;
+  }
+  .text-sky-300 {
+    color: var(--color-sky-300);
+  }
+  .text-sky-900 {
+    color: var(--color-sky-900);
+  }
+  .text-slate-200 {
+    color: var(--color-slate-200);
+  }
+  .text-slate-300 {
+    color: var(--color-slate-300);
+  }
+  .text-slate-900 {
+    color: var(--color-slate-900);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .italic {
+    font-style: italic;
+  }
+  @media (hover: hover) {
+    .hover\:bg-amber-100:hover {
+      background-color: var(--color-amber-100);
+    }
+    .hover\:bg-sky-500:hover {
+      background-color: var(--color-sky-500);
+    }
+    .hover\:text-sky-100:hover {
+      color: var(--color-sky-100);
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
+  }
+  .aria-\[current\=page\]\:text-sky-300[aria-current="page"] {
+    color: var(--color-sky-300);
+  }
+}
+.site-nav {
+  position: relative;
+  z-index: 50;
+  width: 100%;
+}
+.site-nav-sticky {
+  position: sticky;
+  top: 0px;
+  --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.site-nav-bar {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 8);
+  padding-inline: calc(var(--spacing) * 8);
+  padding-block: calc(var(--spacing) * 4);
+  @media (width >= 48rem) {
+    padding-inline: calc(var(--spacing) * 12);
+  }
+  @media (width >= 80rem) {
+    padding-inline: calc(var(--spacing) * 24);
+  }
+}
+.site-nav-logo {
+  display: block;
+  flex-shrink: 0;
+}
+.site-nav-logo img {
+  display: block;
+  height: calc(var(--spacing) * 10);
+  width: auto;
+}
+.site-nav-toggle {
+  display: inline-flex;
+  width: calc(var(--spacing) * 11);
+  height: calc(var(--spacing) * 11);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  @media (width >= 64rem) {
+    display: none;
+  }
+}
+.site-nav-toggle svg {
+  width: calc(var(--spacing) * 7);
+  height: calc(var(--spacing) * 7);
+}
+.site-nav-icon-close, .site-nav-open .site-nav-icon-open {
+  display: none;
+}
+.site-nav-open .site-nav-icon-close {
+  display: block;
+}
+.site-nav-menu {
+  position: absolute;
+  inset-inline: 0px;
+  top: 100%;
+  display: none;
+  flex-direction: column;
+  padding-inline: calc(var(--spacing) * 8);
+  padding-top: calc(var(--spacing) * 2);
+  padding-bottom: calc(var(--spacing) * 6);
+  --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  @media (width >= 48rem) {
+    padding-inline: calc(var(--spacing) * 12);
+  }
+  @media (width >= 64rem) {
+    position: static;
+  }
+  @media (width >= 64rem) {
+    display: flex;
+  }
+  @media (width >= 64rem) {
+    flex-direction: row;
+  }
+  @media (width >= 64rem) {
+    align-items: center;
+  }
+  @media (width >= 64rem) {
+    gap: calc(var(--spacing) * 8);
+  }
+  @media (width >= 64rem) {
+    padding: 0px;
+  }
+  @media (width >= 64rem) {
+    --tw-shadow: 0 0 #0000;
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+}
+.site-nav-open .site-nav-menu {
+  display: flex;
+}
+.site-nav-link {
+  display: block;
+  padding-block: calc(var(--spacing) * 3);
+  font-size: var(--text-lg);
+  line-height: var(--tw-leading, var(--text-lg--line-height));
+  --tw-font-weight: var(--font-weight-medium);
+  font-weight: var(--font-weight-medium);
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+  @media (width >= 64rem) {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  @media (width >= 64rem) {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+}
+.site-nav-link[aria-current="page"] {
+  --tw-font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-semibold);
+}
+.site-nav-button {
+  margin-top: calc(var(--spacing) * 3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-style: var(--tw-border-style);
+  border-width: 2px;
+  border-color: transparent;
+  padding-inline: calc(var(--spacing) * 5);
+  padding-block: calc(var(--spacing) * 2);
+  font-size: var(--text-base);
+  line-height: var(--tw-leading, var(--text-base--line-height));
+  --tw-font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-semibold);
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+  @media (width >= 64rem) {
+    margin-top: 0px;
+  }
+}
+.site-nav-toggle:focus-visible, .site-nav-logo:focus-visible, .site-nav-link:focus-visible, .site-nav-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+@layer components {
+  .hero {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding-inline: calc(var(--spacing) * 8);
+    padding-block: calc(var(--spacing) * 14);
+    padding-block: calc(var(--spacing) * 16);
+    @media (width >= 48rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+    @media (width >= 48rem) {
+      padding-top: calc(var(--spacing) * 12);
+    }
+    @media (width >= 48rem) {
+      padding-bottom: calc(var(--spacing) * 14);
+    }
+    @media (width >= 80rem) {
+      padding-inline: calc(var(--spacing) * 24);
+    }
+  }
+  .hero-content {
+    width: 100%;
+    max-width: var(--container-5xl);
+    @media (width >= 80rem) {
+      max-width: var(--container-6xl);
+    }
+  }
+  .hero h1 {
+    font-family: var(--font-sans);
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+    --tw-leading: 1.1;
+    line-height: 1.1;
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+    @media (width >= 48rem) {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    @media (width >= 64rem) {
+      font-size: var(--text-8xl);
+      line-height: var(--tw-leading, var(--text-8xl--line-height));
+    }
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .hero h2 {
+    margin-top: calc(var(--spacing) * 8);
+    font-family: var(--font-sans);
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    @media (width >= 64rem) {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    @media (width >= 80rem) {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .four-col {
+    width: 100%;
+    padding-inline: calc(var(--spacing) * 8);
+    padding-top: calc(var(--spacing) * 12);
+    padding-bottom: calc(var(--spacing) * 12);
+    @media (width >= 64rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+    @media (width >= 80rem) {
+      padding-top: calc(var(--spacing) * 16);
+    }
+    @media (width >= 80rem) {
+      padding-bottom: calc(var(--spacing) * 16);
+    }
+  }
+  .four-col-intro {
+    margin-inline: auto;
+    margin-bottom: calc(var(--spacing) * 12);
+    width: 100%;
+    text-align: center;
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    @media (width >= 48rem) {
+      margin-bottom: calc(var(--spacing) * 16);
+    }
+    @media (width >= 48rem) {
+      max-width: 64ch;
+    }
+    @media (width >= 64rem) {
+      max-width: 80ch;
+    }
+    @media (width >= 80rem) {
+      max-width: 102ch;
+    }
+  }
+  .four-col-intro h2 {
+    --tw-font-weight: var(--font-weight-light);
+    font-weight: var(--font-weight-light);
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+    @media (width >= 48rem) {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    @media (width >= 80rem) {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    --tw-leading: calc(var(--spacing) * 12);
+    line-height: calc(var(--spacing) * 12);
+    @media (width >= 48rem) {
+      --tw-leading: var(--leading-tight);
+      line-height: var(--leading-tight);
+    }
+  }
+  .four-col-intro h2.four-col-large {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+    @media (width >= 48rem) {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    @media (width >= 80rem) {
+      font-size: var(--text-7xl);
+      line-height: var(--tw-leading, var(--text-7xl--line-height));
+    }
+    --tw-leading: calc(var(--spacing) * 13);
+    line-height: calc(var(--spacing) * 13);
+    @media (width >= 48rem) {
+      --tw-leading: calc(var(--spacing) * 16);
+      line-height: calc(var(--spacing) * 16);
+    }
+    @media (width >= 80rem) {
+      --tw-leading: calc(var(--spacing) * 20);
+      line-height: calc(var(--spacing) * 20);
+    }
+  }
+  .four-col-intro p {
+    margin-top: calc(var(--spacing) * 3);
+    --tw-leading: var(--leading-normal);
+    line-height: var(--leading-normal);
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+    @media (width >= 48rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+    @media (width >= 80rem) {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+  }
+  .four-col-intro p.four-col-large {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+    @media (width >= 48rem) {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    @media (width >= 80rem) {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+  }
+  .four-col-intro-left .four-col-intro {
+    max-width: 460px;
+    text-align: left;
+    @media (width >= 48rem) {
+      max-width: 1356px;
+    }
+  }
+  .four-col-small-2.four-col-intro-left .four-col-intro {
+    max-width: 1356px;
+  }
+  @media (width >= 48rem) {
+    .four-col-intro-left .four-col-intro > * {
+      max-width: 728px;
+    }
+  }
+  @media (width >= 64rem) {
+    .four-col-intro-left .four-col-intro > * {
+      max-width: 910px;
+    }
+  }
+  @media (width >= 80rem) {
+    .four-col-intro-left .four-col-intro > * {
+      max-width: 1160px;
+    }
+  }
+  .four-col-grid {
+    margin-inline: auto;
+    display: grid;
+    width: 100%;
+    max-width: 460px;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: calc(var(--spacing) * 12);
+    @media (width >= 48rem) {
+      max-width: 1356px;
+    }
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @media (width >= 48rem) {
+      column-gap: calc(var(--spacing) * 14);
+    }
+    @media (width >= 48rem) {
+      row-gap: calc(var(--spacing) * 12);
+    }
+    @media (width >= 80rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    @media (width >= 80rem) {
+      column-gap: calc(var(--spacing) * 18);
+    }
+  }
+  .four-col-small-2 .four-col-grid {
+    max-width: 1356px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: calc(var(--spacing) * 4);
+    row-gap: calc(var(--spacing) * 8);
+    @media (width >= 48rem) {
+      column-gap: calc(var(--spacing) * 8);
+    }
+    @media (width >= 48rem) {
+      row-gap: calc(var(--spacing) * 12);
+    }
+    @media (width >= 80rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    @media (width >= 80rem) {
+      column-gap: calc(var(--spacing) * 6);
+    }
+  }
+  .four-col-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .four-col-card img {
+    display: block;
+    height: auto;
+    width: 100%;
+  }
+  .four-col-card h3 {
+    margin-top: calc(var(--spacing) * 4);
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    @media (width >= 48rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+  .four-col-card p {
+    margin-top: var(--spacing);
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    --tw-leading: var(--leading-normal);
+    line-height: var(--leading-normal);
+    @media (width >= 48rem) {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+  }
+  .four-col-card-bg .four-col-card {
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+  }
+  .four-col-card-bg .four-col-card-body {
+    padding-inline: calc(var(--spacing) * 6);
+    padding-bottom: calc(var(--spacing) * 6);
+  }
+  .four-col-icon {
+    display: block;
+    flex-shrink: 0;
+  }
+  .four-col-card-bg .four-col-icon {
+    margin-inline: calc(var(--spacing) * 6);
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .four-col-bordered .four-col-card {
+    padding: calc(var(--spacing) * 3);
+  }
+  .four-col-bordered .four-col-card-body {
+    padding-inline: 0px;
+    padding-bottom: 0px;
+  }
+  .four-col-bordered .four-col-icon {
+    margin: 0px;
+  }
+  .four-col-bordered .four-col-card.rounded-xl img, .four-col-bordered .four-col-card.rounded-xl .four-col-image {
+    border-radius: var(--radius-lg);
+  }
+  .four-col-image {
+    display: block;
+    overflow: hidden;
+  }
+  .four-col-image img, .four-col-icon {
+    transition: transform 300ms ease-out, filter 300ms ease-out;
+  }
+  .four-col-card:has(.four-col-button) {
+    position: relative;
+  }
+  .four-col-button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .four-col-card:has(.four-col-button:hover) .four-col-image img, .four-col-card:has(.four-col-button:focus-visible) .four-col-image img {
+    transform: scale(1.05);
+    filter: brightness(0.85);
+  }
+  .four-col-card:has(.four-col-button:hover) .four-col-icon, .four-col-card:has(.four-col-button:focus-visible) .four-col-icon {
+    transform: scale(1.1);
+  }
+  .four-col-bordered .four-col-card {
+    transition: translate 300ms ease-out, box-shadow 300ms ease-out;
+  }
+  .four-col-bordered .four-col-card:has(.four-col-button:hover), .four-col-bordered .four-col-card:has(.four-col-button:focus-visible) {
+    translate: 0 -4px;
+  }
+  .four-col-bordered .four-col-card:not([class*="shadow"]):has(.four-col-button:hover), .four-col-bordered .four-col-card:not([class*="shadow"]):has(.four-col-button:focus-visible) {
+    box-shadow: 0 12px 24px -8px rgb(0 0 0 / 0.2);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .four-col-card .four-col-image img, .four-col-card .four-col-icon {
+      transform: none !important;
+    }
+    .four-col-bordered .four-col-card {
+      translate: none !important;
+    }
+  }
+  .four-col-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+  .four-col-buttons {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--spacing) * 4);
+    padding-top: calc(var(--spacing) * 6);
+  }
+  .four-col-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 2);
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+    border-color: transparent;
+    padding-inline: calc(var(--spacing) * 5);
+    padding-block: calc(var(--spacing) * 2.5);
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    text-decoration-line: none;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+    &:focus-visible {
+      outline-offset: 4px;
+    }
+    @media (width >= 64rem) {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+  .four-col-button-icon {
+    width: calc(var(--spacing) * 4);
+    height: calc(var(--spacing) * 4);
+    flex-shrink: 0;
+    transition-property: transform, translate, scale, rotate;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .four-col-button:hover .four-col-icon-nudge-right {
+      --tw-translate-x: calc(var(--spacing) * 0.75);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .four-col-button:hover .four-col-icon-nudge-up-right {
+      --tw-translate-x: calc(var(--spacing) * 0.5);
+      --tw-translate-y: calc(var(--spacing) * -0.5);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+  }
+  .four-col-cards-centre .four-col-card {
+    text-align: center;
+  }
+  .four-col-cards-centre .four-col-card .four-col-icon {
+    margin-inline: auto;
+  }
+  .four-col-cards-centre .four-col-buttons {
+    justify-content: center;
+  }
+  .four-col-intro h2, .four-col-intro p, .four-col-card h3, .four-col-card p {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .four-col-badge {
+    margin-bottom: calc(var(--spacing) * 5);
+    display: inline-block;
+    padding-inline: calc(var(--spacing) * 3);
+    padding-block: calc(var(--spacing) * 1.5);
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .four-col .four-col-badge + * {
+    margin-top: 0px;
+  }
+  .site-footer {
+    width: 100%;
+  }
+  .site-footer-main {
+    padding-inline: calc(var(--spacing) * 6);
+    padding-block: calc(var(--spacing) * 12);
+    @media (width >= 48rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+    @media (width >= 48rem) {
+      padding-block: calc(var(--spacing) * 16);
+    }
+  }
+  .site-footer-inner {
+    margin-inline: auto;
+    display: flex;
+    width: 100%;
+    max-width: var(--container-6xl);
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .site-footer-left .site-footer-inner {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .site-footer-name {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+    @media (width >= 64rem) {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    overflow-wrap: anywhere;
+  }
+  .site-footer-tagline {
+    margin-top: calc(var(--spacing) * 3);
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+    @media (width >= 48rem) {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    @media (width >= 64rem) {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    overflow-wrap: anywhere;
+  }
+  .site-footer-nav {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  .site-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: calc(var(--spacing) * 10);
+    row-gap: calc(var(--spacing) * 3);
+  }
+  .site-footer-left .site-footer-links {
+    justify-content: flex-start;
+  }
+  .site-footer-link {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    text-decoration-line: underline;
+    text-decoration-thickness: 0.06em;
+    text-underline-offset: 0.4em;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    @media (width >= 48rem) {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+    @media (width >= 64rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+  .site-footer-social {
+    margin-top: calc(var(--spacing) * 12);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: calc(var(--spacing) * 8);
+    @media (width >= 48rem) {
+      gap: calc(var(--spacing) * 10);
+    }
+    @media (width >= 64rem) {
+      gap: calc(var(--spacing) * 12);
+    }
+  }
+  .site-footer-left .site-footer-social {
+    justify-content: flex-start;
+  }
+  .site-footer-social a {
+    display: inline-flex;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .site-footer-icon {
+    width: calc(var(--spacing) * 8);
+    height: calc(var(--spacing) * 8);
+  }
+  .site-footer-link:focus-visible, .site-footer-social a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+  .site-footer-inner > :first-child {
+    margin-top: 0px;
+  }
+  .site-footer-bottom {
+    padding-inline: calc(var(--spacing) * 6);
+    padding-block: calc(var(--spacing) * 5);
+    text-align: center;
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+    @media (width >= 48rem) {
+      padding-inline: calc(var(--spacing) * 12);
+    }
+  }
+  .site-footer-bottom p {
+    margin-inline: auto;
+    max-width: var(--container-6xl);
+  }
+  .site-footer-left .site-footer-bottom {
+    text-align: left;
+  }
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-border-style: solid;
+      --tw-leading: initial;
+      --tw-duration: initial;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+    }
+  }
+}
+</style>
+
+    <style type="text/tailwindcss">
+
+        /* Paste all CSS styles here */
+
+ /* Navbar: logo on the left, links on the right. Below lg (1024px)
+       the links move into a drop-down menu, opened by the menu button. */
+    .site-nav {
+        @apply relative z-50 w-full;
+    }
+
+    /* "Sticky": add site-nav-sticky. The navbar stays at the top of
+       the screen as the page scrolls, with a shadow to lift it. */
+    .site-nav-sticky {
+        @apply sticky top-0 shadow-md;
+    }
+
+    .site-nav-bar {
+        @apply flex w-full items-center justify-between gap-8 px-8 py-4 md:px-12 xl:px-24;
+    }
+
+    /* Logo: 200 x 40 pixels */
+    .site-nav-logo {
+        @apply block shrink-0;
+    }
+
+    .site-nav-logo img {
+        @apply block h-10 w-auto;
+    }
+
+    /* Menu button: shown below lg only. The script swaps the
+       menu icon for a close icon while the menu is open. */
+    .site-nav-toggle {
+        @apply inline-flex size-11 cursor-pointer items-center justify-center rounded-md lg:hidden;
+    }
+
+    .site-nav-toggle svg {
+        @apply size-7;
+    }
+
+    .site-nav-icon-close,
+    .site-nav-open .site-nav-icon-open {
+        @apply hidden;
+    }
+
+    .site-nav-open .site-nav-icon-close {
+        @apply block;
+    }
+
+    /* Links. Below lg: a drop-down panel under the bar, shown when
+       the script adds site-nav-open to the nav. From lg: a row. */
+    .site-nav-menu {
+        @apply absolute inset-x-0 top-full hidden flex-col px-8 pt-2 pb-6 shadow-lg md:px-12 lg:static lg:flex lg:flex-row lg:items-center lg:gap-8 lg:p-0 lg:shadow-none;
+    }
+
+    .site-nav-open .site-nav-menu {
+        @apply flex;
+    }
+
+    .site-nav-link {
+        @apply block py-3 text-lg font-medium transition-colors lg:py-2 lg:text-lg;
+    }
+
+    /* The link to the page you are on: add aria-current="page" */
+    .site-nav-link[aria-current="page"] {
+        @apply font-semibold;
+    }
+
+    /* Last link as a button: its shape and colours are classes in the HTML */
+    .site-nav-button {
+        @apply mt-3 inline-flex items-center justify-center border-2 border-transparent px-5 py-2 text-base font-semibold transition-colors lg:mt-0;
+    }
+
+    .site-nav-toggle:focus-visible,
+    .site-nav-logo:focus-visible,
+    .site-nav-link:focus-visible,
+    .site-nav-button:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 4px;
+    }
+
+
+
+
+
+
+/* ===== Hero ===== */
+
+
+@layer components {
+
+    .hero {
+        @apply flex w-full items-center px-8 py-16 md:px-12 md:pt-12 md:pb-14 py-14 xl:px-24;
+    }
+
+    .hero-content {
+        @apply w-full max-w-5xl xl:max-w-6xl;
+    }
+
+    .hero h1 {
+        @apply font-sans font-normal leading-[1.1] tracking-tight text-5xl md:text-6xl lg:text-8xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .hero h2 {
+        @apply mt-8 font-sans font-normal leading-snug text-2xl lg:text-3xl xl:text-4xl;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+}
+
+
+/* ===== Four-column section ===== */
+
+@layer components {
+
+    .four-col {
+        @apply w-full px-8 pt-12 pb-12 lg:px-12 xl:pt-16 xl:pb-16;
+    }
+
+    /* Intro: centred above the columns, with a maximum width from md up.
+       text-lg sets the size of 1ch for the max widths
+       (64ch is about 730px, 80ch about 910px, 102ch about 1160px). */
+    .four-col-intro {
+        @apply mx-auto mb-12 w-full text-center text-lg md:mb-16 md:max-w-[64ch] lg:max-w-[80ch] xl:max-w-[102ch];
+    }
+
+    .four-col-intro h2 {
+        @apply font-light tracking-tight;
+        @apply text-4xl md:text-5xl xl:text-6xl;
+        @apply leading-12 md:leading-tight;
+    }
+
+    /* Larger heading: add four-col-large */
+    .four-col-intro h2.four-col-large {
+        @apply text-5xl md:text-6xl xl:text-7xl;
+        @apply leading-13 md:leading-16 xl:leading-20;
+    }
+
+    .four-col-intro p {
+        @apply mt-3 leading-normal;
+        @apply text-xl md:text-2xl xl:text-3xl;
+    }
+
+    /* Larger intro text: add four-col-large */
+    .four-col-intro p.four-col-large {
+        @apply leading-snug text-2xl md:text-3xl xl:text-4xl;
+    }
+
+    /* "Intro alignment: Left": add four-col-intro-left to the section.
+       The intro lines up with the left edge of the cards, and its
+       text stays a readable width. */
+    .four-col-intro-left .four-col-intro {
+        @apply max-w-[460px] text-left md:max-w-[1356px];
+    }
+
+    .four-col-small-2.four-col-intro-left .four-col-intro {
+        @apply max-w-[1356px];
+    }
+
+    .four-col-intro-left .four-col-intro > * {
+        /* Same widths as the centred intro. In px, because ch here would
+           be measured on each heading or paragraph's own, larger text. */
+        @apply md:max-w-[728px] lg:max-w-[910px] xl:max-w-[1160px];
+    }
+
+    /* Phones: one centred column no wider than the images (460px).
+       From md (768px): two columns. From xl (1280px): four columns. */
+    .four-col-grid {
+        @apply mx-auto grid w-full max-w-[460px] grid-cols-1 gap-12 md:max-w-[1356px] md:grid-cols-2 md:gap-x-14 md:gap-y-12 xl:grid-cols-4 xl:gap-x-18;
+    }
+
+    /* Optional: two columns on phones too */
+    .four-col-small-2 .four-col-grid {
+        @apply max-w-[1356px] grid-cols-2 gap-x-4 gap-y-8 md:gap-x-8 md:gap-y-12 xl:grid-cols-4 xl:gap-x-6;
+    }
+
+    .four-col-card {
+        @apply flex flex-col;
+    }
+
+    .four-col-card img {
+        @apply block h-auto w-full;
+    }
+
+    /* Fixed card text sizes, which suit the narrow columns */
+    .four-col-card h3 {
+        @apply mt-4 text-2xl md:text-2xl font-normal leading-snug;
+    }
+
+    .four-col-card p {
+        @apply mt-1 text-lg md:text-xl leading-normal;
+    }
+
+    /* Column background: coloured cards with padding and rounded corners;
+       the image runs edge to edge across the top. */
+    .four-col-card-bg .four-col-card {
+        @apply overflow-hidden rounded-xl;
+    }
+
+    .four-col-card-bg .four-col-card-body {
+        @apply px-6 pb-6;
+    }
+
+    /* Card icons: shown instead of the image. Size and colour are
+       classes in the HTML. */
+    .four-col-icon {
+        @apply block shrink-0;
+    }
+
+    .four-col-card-bg .four-col-icon {
+        @apply mx-6 mt-6;
+    }
+
+    /* Card borders: add four-col-bordered to the section. The card gets
+       padding, so the image sits inside the border. Thickness, corners,
+       shadow and colours are classes on each card in the HTML. */
+    .four-col-bordered .four-col-card {
+        @apply p-3;
+    }
+
+    .four-col-bordered .four-col-card-body {
+        @apply px-0 pb-0;
+    }
+
+    .four-col-bordered .four-col-icon {
+        @apply m-0;
+    }
+
+    /* Rounded cards: slightly smaller rounded corners on the image */
+    .four-col-bordered .four-col-card.rounded-xl img,
+    .four-col-bordered .four-col-card.rounded-xl .four-col-image {
+        @apply rounded-lg;
+    }
+
+    /* The image sits in a frame, so it can zoom within it on hover. */
+    .four-col-image {
+        @apply block overflow-hidden;
+    }
+
+    .four-col-image img,
+    .four-col-icon {
+        transition: transform 300ms ease-out, filter 300ms ease-out;
+    }
+
+    /* Whole card is a link: the button's clickable area stretches
+       over the card. Hovering anywhere on it (or tabbing to the
+       button) zooms and darkens the image, or enlarges the icon. */
+    .four-col-card:has(.four-col-button) {
+        @apply relative;
+    }
+
+    .four-col-button::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+    }
+
+    .four-col-card:has(.four-col-button:hover) .four-col-image img,
+    .four-col-card:has(.four-col-button:focus-visible) .four-col-image img {
+        transform: scale(1.05);
+        filter: brightness(0.85);
+    }
+
+    .four-col-card:has(.four-col-button:hover) .four-col-icon,
+    .four-col-card:has(.four-col-button:focus-visible) .four-col-icon {
+        transform: scale(1.1);
+    }
+
+    /* Bordered cards also lift slightly. Cards without a shadow
+       get a soft one while lifted. */
+    .four-col-bordered .four-col-card {
+        transition: translate 300ms ease-out, box-shadow 300ms ease-out;
+    }
+
+    .four-col-bordered .four-col-card:has(.four-col-button:hover),
+    .four-col-bordered .four-col-card:has(.four-col-button:focus-visible) {
+        translate: 0 -4px;
+    }
+
+    .four-col-bordered .four-col-card:not([class*="shadow"]):has(.four-col-button:hover),
+    .four-col-bordered .four-col-card:not([class*="shadow"]):has(.four-col-button:focus-visible) {
+        box-shadow: 0 12px 24px -8px rgb(0 0 0 / 0.2);
+    }
+
+    /* Reduced motion: keep the darkening and shadow, drop the
+       zoom and lift */
+    @media (prefers-reduced-motion: reduce) {
+        .four-col-card .four-col-image img,
+        .four-col-card .four-col-icon {
+            transform: none !important;
+        }
+
+        .four-col-bordered .four-col-card {
+            translate: none !important;
+        }
+    }
+
+    /* Card buttons: the last item in each card. The card body stretches,
+       so buttons line up along the bottom of each row of cards. */
+    .four-col-card-body {
+        @apply flex flex-1 flex-col;
+    }
+
+    .four-col-buttons {
+        @apply mt-auto flex flex-wrap gap-4 pt-6;
+    }
+
+    /* A link styled as a button; its shape and colours are classes in the HTML. */
+    .four-col-button {
+        @apply inline-flex items-center justify-center gap-2 border-2 border-transparent px-5 py-2.5 text-base lg:text-lg font-semibold no-underline transition-colors duration-200 focus-visible:outline-offset-4;
+    }
+
+    /* Optional icon after the button text */
+    .four-col-button-icon {
+        @apply size-4 shrink-0 transition-transform duration-200;
+    }
+
+    /* Arrows nudge in their direction on hover */
+    .four-col-button:hover .four-col-icon-nudge-right {
+        @apply motion-safe:translate-x-0.75;
+    }
+
+    .four-col-button:hover .four-col-icon-nudge-up-right {
+        @apply motion-safe:translate-x-0.5 motion-safe:-translate-y-0.5;
+    }
+
+    /* "Card alignment: Centre": add four-col-cards-centre to the section.
+       Everything in each card is centred: icon, H3, text and button. */
+    .four-col-cards-centre .four-col-card {
+        @apply text-center;
+    }
+
+    .four-col-cards-centre .four-col-card .four-col-icon {
+        @apply mx-auto;
+    }
+
+    .four-col-cards-centre .four-col-buttons {
+        @apply justify-center;
+    }
+
+    /* Edited text stays plain and wraps safely */
+    .four-col-intro h2,
+    .four-col-intro p,
+    .four-col-card h3,
+    .four-col-card p {
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+
+    /* Badge: a short label above the H2. Its shape, weight and
+       colours are classes in the HTML. */
+    .four-col-badge {
+        @apply mb-5 inline-block px-3 py-1.5 text-sm font-normal;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    .four-col .four-col-badge + * {
+        @apply mt-0;
+    }
+
+}
+/* ===== Footer ===== */
+
+@layer components {
+
+    /* Footer: name, tagline, links and social icons, with a
+       copyright bar underneath. Centred unless site-footer-left
+       is added to the footer. */
+    .site-footer {
+        @apply w-full;
+    }
+
+    .site-footer-main {
+        @apply px-6 py-12 md:px-12 md:py-16;
+    }
+
+    .site-footer-inner {
+        @apply mx-auto flex w-full max-w-6xl flex-col items-center text-center;
+    }
+
+    .site-footer-left .site-footer-inner {
+        @apply items-start text-left;
+    }
+
+    .site-footer-name {
+        @apply font-normal leading-tight tracking-tight text-5xl lg:text-6xl;
+        overflow-wrap: anywhere;
+    }
+
+    .site-footer-tagline {
+        @apply mt-3 leading-snug text-2xl md:text-3xl lg:text-4xl;
+        overflow-wrap: anywhere;
+    }
+
+    /* Links: a list inside a nav, underlined in both states */
+    .site-footer-nav {
+        @apply mt-8;
+    }
+
+    .site-footer-links {
+        @apply flex flex-wrap justify-center gap-x-10 gap-y-3;
+    }
+
+    .site-footer-left .site-footer-links {
+        @apply justify-start;
+    }
+
+    .site-footer-link {
+        @apply underline decoration-[0.06em] underline-offset-[0.4em] transition-colors text-lg md:text-xl lg:text-2xl;
+    }
+
+    /* Social icons: each link has an aria-label, because an icon
+       on its own says nothing to a screen reader. */
+    .site-footer-social {
+        @apply mt-12 flex flex-wrap justify-center gap-8 md:gap-10 lg:gap-12;
+    }
+
+    .site-footer-left .site-footer-social {
+        @apply justify-start;
+    }
+
+    .site-footer-social a {
+        @apply inline-flex transition-colors;
+    }
+
+    .site-footer-icon {
+        @apply size-8;
+    }
+
+    .site-footer-link:focus-visible,
+    .site-footer-social a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 4px;
+        border-radius: 2px;
+    }
+
+    /* Whatever comes first starts at the top */
+    .site-footer-inner > :first-child {
+        @apply mt-0;
+    }
+
+    /* Copyright bar */
+    .site-footer-bottom {
+        @apply px-6 py-5 text-center text-base md:px-12;
+    }
+
+    .site-footer-bottom p {
+        @apply mx-auto max-w-6xl;
+    }
+
+    .site-footer-left .site-footer-bottom {
+        @apply text-left;
+    }
+
+}
+
+    </style>
+</head>
+
+<body>
+
+    <nav class="site-nav bg-slate-900" aria-label="Main">
+    <div class="site-nav-bar">
+        <a class="site-nav-logo" href="https://www.munnelly.com/dorset/projects-ui/project-store/"><img src="./index_files/logo-white.png" alt="Ian Chritos"></a>
+        <button type="button" class="site-nav-toggle text-slate-300" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu">
+            <svg class="site-nav-icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"></path></svg>
+            <svg class="site-nav-icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"></path></svg>
+        </button>
+        <ul id="site-nav-menu" class="site-nav-menu bg-slate-900">
+            <li><a class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300" href="https://www.munnelly.com/dorset/projects-ui/project-store/">HOME</a></li>
+            <li><a href="https://www.munnelly.com/dorset/projects-ui/project-store/portfolio/index.html" class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300">PORTFOLIO</a></li>
+            <li><a aria-current="page" class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300" href="https://www.munnelly.com/dorset/projects-ui/project-store/sample/">STORE</a></li>
+            <li><a href="https://www.munnelly.com/dorset/projects-ui/project-store/contact/index.html" class="site-nav-button rounded-lg bg-sky-300 text-slate-900 hover:bg-sky-500">CONTACT</a></li>
+        </ul>
+    </div>
+</nav>
+
+
+
+<!-- Hero -->
+<header class="hero bg-sky-950">
+    <div class="hero-content">
+        <h1 class="text-sky-300 tracking-[-0.050em]">Store</h1>
+        <h2 class="text-slate-300 tracking-[-0.025em]">A selection of hand-picked quality books from Amazon to enhance your web design, web development, digital business and programming skills.</h2>
+    </div>
+</header>
+
+
+
+    <main>
+
+<!-- Four-column section -->
+<section class="four-col four-col-cards-centre  bg-slate-900">
+
+    <div class="four-col-grid">
+
+        <article class="four-col-card">
+            <div class="four-col-image"><img src="./index_files/book-1.png" alt="placeholder image" loading="lazy" decoding="async" width="300" height="372"></div>
+            <div class="four-col-card-body">
+                <h3 class="text-white italic">The Principles of Beautiful Web Design</h3>
+                <p class="text-white">Jason Beaird &amp; Alex Walker</p>
+                <div class="four-col-buttons">
+                    <a href="https://www.amazon.co.uk/dp/1925836363/" class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                        Learn more
+                        <svg class="four-col-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="four-col-card">
+            <div class="four-col-image"><img src="./index_files/book-2.png" alt="Responsive Web Design with HTML5 and CSS3" loading="lazy" decoding="async" width="300" height="372"></div>
+            <div class="four-col-card-body">
+                <h3 class="text-white italic">Responsive Web Design</h3>
+                <p class="text-white">Ben Frain</p>
+                <div class="four-col-buttons">
+                    <a href="https://www.amazon.co.uk/dp/1849693188/" class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                        Learn more
+                        <svg class="four-col-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="four-col-card">
+            <div class="four-col-image"><img src="./index_files/book-3.png" alt="The Complete Website Planning Guide" loading="lazy" decoding="async"></div>
+            <div class="four-col-card-body">
+                <h3 class="text-white italic">The Complete Website Planning Guide</h3>
+                <p class="text-white">Darryl King</p>
+                <div class="four-col-buttons">
+                    <a href="https://www.amazon.co.uk/dp/0648053709/" class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                        Learn more
+                        <svg class="four-col-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="four-col-card">
+            <div class="four-col-image"><img src="./index_files/book-4.png" alt="Making Your Website Work" loading="lazy" decoding="async"></div>
+            <div class="four-col-card-body">
+                <h3 class="text-white italic">Making Your <br>Website Work</h3>
+                <p class="text-white">Gill Andrews</p>
+                <div class="four-col-buttons">
+                    <a href="https://www.amazon.co.uk/dp/1706664680/" class="four-col-button rounded-lg bg-amber-200 text-sky-900 hover:bg-amber-100">
+                        Learn more
+                        <svg class="four-col-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+    </main>
+
+<!-- Footer: replaces the empty <footer> in the starter page -->
+<footer class="site-footer">
+    <div class="site-footer-main bg-sky-950">
+        <div class="site-footer-inner">
+            <p class="site-footer-name text-white font-bold">Ian Christos</p>
+            <p class="site-footer-tagline text-slate-300 italic">Frontend Developer</p>
+            <nav class="site-footer-nav" aria-label="Footer">
+                <ul class="site-footer-links">
+                    <li><a class="site-footer-link text-sky-300 hover:text-sky-100" href="https://www.munnelly.com/dorset/projects-ui/project-store/">Home</a></li>
+                    <li><a href="https://www.munnelly.com/dorset/projects-ui/project-store/portfolio/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Portfolio</a></li>
+                    <li><a class="site-footer-link text-sky-300 hover:text-sky-100" href="https://www.munnelly.com/dorset/projects-ui/project-store/sample/">Store</a></li>
+                    <li><a href="https://www.munnelly.com/dorset/projects-ui/project-store/contact/index.html" class="site-footer-link text-sky-300 hover:text-sky-100">Contact</a></li>
+
+                    <li><a href="https://www.munnelly.com/dorset/projects-ui/project-store/privacy.html" class="site-footer-link text-sky-300 hover:text-sky-100">Legal &amp; Privacy</a></li>
+                </ul>
+            </nav>
+            <ul class="site-footer-social" aria-label="Social media">
+                <li><a href="https://www.linkedin.com/" aria-label="LinkedIn" class="text-sky-300 hover:text-sky-100"><svg class="site-footer-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path></svg></a></li>
+                <li><a href="https://github.com/" aria-label="GitHub" class="text-sky-300 hover:text-sky-100"><svg class="site-footer-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path></svg></a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="site-footer-bottom bg-slate-900">
+        <p class="text-slate-200">Copyright © 2026 Ian Christos. All rights reserved.</p>
+    </div>
+</footer>
+<script src="./index_files/menus.js.download"></script>
+
+
+</body></html>
