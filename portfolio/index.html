@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mary Smith 12345 | Portfolio of Projects</title>
+    <title>Ian Christos 83220 | Portfolio of Projects</title>
 	<meta name="description" content="Short, unique description of web page. Often used as the snippet shown in search results. About 120 characters is ideal.">
     
     <!-- Link to Tailwind CSS CDN -->
@@ -39,9 +39,28 @@
         @apply block shrink-0;
     }
 
-    .site-nav-logo img {
-        @apply block h-10 w-auto;
-    }
+    .site-nav-logo img,
+.site-nav-logo-icon {
+    @apply block h-10 w-auto;
+}
+
+.site-nav-logo-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.site-nav-logo-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+}
+
+.site-nav-logo-name strong {
+    color: #38bdf8;
+    font-weight: 700;
+}
 
     /* Menu button: shown below lg only. The script swaps the
        menu icon for a close icon while the menu is open. */
@@ -474,7 +493,14 @@
      On each page, move it to that page's link. -->
 <nav class="site-nav bg-slate-900" aria-label="Main">
     <div class="site-nav-bar">
-        <a href="../index.html" class="site-nav-logo"><img src="../assets/img/logo-white.png" alt="Mary Smith"></a>
+        <a class="site-nav-logo flex items-center gap-3" href="../index.html" aria-label="Ian Christos">
+    <svg class="site-nav-logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" aria-hidden="true">
+        <rect width="48" height="48" rx="11" fill="#172554"/>
+        <path d="M12 12h6v24h-6z" fill="#38bdf8"/>
+        <path d="M36 15a12 12 0 1 0 0 18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <span class="site-nav-logo-name">Ian <strong>Christos</strong></span>
+</a>
         <button type="button" class="site-nav-toggle text-slate-300" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu">
             <svg class="site-nav-icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
             <svg class="site-nav-icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
@@ -600,7 +626,7 @@
 <footer class="site-footer">
     <div class="site-footer-main bg-sky-950">
         <div class="site-footer-inner">
-            <p class="site-footer-name text-white font-bold">Mary Smith</p>
+            <p class="site-footer-name text-white font-bold">Ian Christos</p>
             <p class="site-footer-tagline text-slate-300 italic">Frontend Developer</p>
             <nav class="site-footer-nav" aria-label="Footer">
                 <ul class="site-footer-links">
@@ -619,7 +645,7 @@
         </div>
     </div>
     <div class="site-footer-bottom bg-slate-900">
-        <p class="text-slate-300">Copyright © 2026 Mary Smith. All rights reserved.</p>
+        <p class="text-slate-300">Copyright © 2026 Ian Christos. All rights reserved.</p>
     </div>
 </footer>
 
