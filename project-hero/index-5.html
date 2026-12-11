@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,7 +11,7 @@
     <!-- Preload the hero image so it appears as soon as possible -->
     <link rel="preload" as="image" href="assets/img/ui-designer.jpg">
 
-   <!-- Tailwind CSS -->
+    <!-- Tailwind CSS -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <style type="text/tailwindcss">
@@ -72,16 +73,16 @@
     }
 
     .hero h1 {
-        @apply font-sans text-4xl font-normal leading-[1.15] tracking-tight md:text-5xl xl:text-6xl;
-        overflow-wrap: anywhere;
-        white-space: pre-wrap;
-    }
+    @apply font-sans text-4xl font-normal leading-[1.15] tracking-tight md:text-5xl xl:text-6xl;
+    overflow-wrap: normal;
+    white-space: normal;
+}
 
     .hero h2 {
-        @apply mt-6 font-sans text-lg font-normal leading-normal md:text-xl;
-        overflow-wrap: anywhere;
-        white-space: pre-wrap;
-    }
+    @apply mt-6 font-sans text-lg font-normal leading-normal md:text-xl;
+    overflow-wrap: normal;
+    white-space: normal;
+}
 
     /* Badge: a short label above the H1. Its shape and colours
        are classes in the HTML. */
@@ -231,11 +232,12 @@ header.theme-dark h2 {
     </style>
 
 
-	<!-- Google Fonts -->
+    <!-- Google Fonts -->
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Zilla+Slab&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Zilla+Slab&display=swap"
+        rel="stylesheet">
 
 
 </head>
@@ -244,48 +246,61 @@ header.theme-dark h2 {
 
 <body>
 
-        <!-- PASTE the hero block HTML under here -->
-<!-- Hero (split) -->
-<header class="hero hero-split-fill hero-min-height bg-slate-900">
-    <div class="hero-split-grid">
+    <!-- PASTE the hero block HTML under here -->
+    <!-- Hero (split) -->
+    <header class="hero hero-split-fill hero-min-height bg-slate-900">
+        <div class="hero-split-grid">
 
-        <div class="hero-content">
-            <p class="hero-badge rounded-md font-bold bg-slate-900 text-white">Mathues Carvalho</p>
-            <h1 class="font-bold text-green-100 tracking-[-0.050em]">UI DESIGNER</h1>
-            <h2 class="text-slate-300 tracking-[-0.025em]">Creating human-friendly interfaces for mobile and web apps.
-    </h2>
-            <div class="hero-buttons">
-                <a href="#" class="hero-button rounded-lg bg-green-100 text-slate-900 hover:bg-green-50">
-                    Hire me
-                    <svg class="hero-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
-                </a>
-                <a href="#" class="hero-button hero-button-secondary rounded-lg border-green-100 text-green-100 hover:border-green-50 hover:text-green-50">
-                    Recent Work
-                    <svg class="hero-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></svg>
-                </a>
+            <div class="hero-content">
+                <p class="hero-badge rounded-md font-bold bg-slate-900 text-white">Ian Christos</p>
+                <h1 class="font-bold text-green-100 tracking-[-0.050em]">UI DESIGNER</h1>
+                <h2 class="text-slate-300 tracking-[-0.025em]">Creating human-friendly interfaces for mobile and web
+                    apps.</h2>
+                <div class="hero-buttons">
+                    <a href="#" class="hero-button rounded-lg bg-green-100 text-slate-900 hover:bg-green-50">
+                        Hire me
+                        <svg class="hero-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+                    <a href="#"
+                        class="hero-button hero-button-secondary rounded-lg border-green-100 text-green-100 hover:border-green-50 hover:text-green-50">
+                        Recent Work
+                        <svg class="hero-button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" />
+                        </svg>
+                    </a>
+                </div>
             </div>
+
+            <div class="hero-split-media">
+                <img class="hero-split-image" src="assets/img/ui-designer.jpg" alt="Placeholder image" width="1200"
+                    height="900" fetchpriority="high">
+            </div>
+
         </div>
+    </header>
 
-        <div class="hero-split-media">
-            <img class="hero-split-image" src="assets/img/ui-designer.jpg" alt="Placeholder image" width="1200" height="900" fetchpriority="high">
-        </div>
 
-    </div>
-</header>
+    <!-- =============== Do not remove anything below this line ================= -->
 
-		
-        <!-- =============== Do not remove anything below this line ================= -->
+    <main>
+        <section class="w-full px-6 py-16 md:px-12 md:py-24 text-center">
+            <p class="text-xl"><a href="index-1.html" class="text-blue-800 underline underline-offset-6">Hero Block
+                    1</a> |
+                <a href="index-2.html" class="text-blue-800 underline underline-offset-6">Hero Block 2</a> |
+                <a href="index-3.html" class="text-blue-800 underline underline-offset-6">Hero Block 3</a> |
+                <a href="index-4.html" class="text-blue-800 underline underline-offset-6">Hero Block 4</a> |
+                Hero Block 5
+            </p>
+        </section>
 
-	<main>
-			<section class="w-full px-6 py-16 md:px-12 md:py-24 text-center">
-				<p class="text-xl"><a href="index-1.html" class="text-blue-800 underline underline-offset-6">Hero Block 1</a> | 
-				<a href="index-2.html" class="text-blue-800 underline underline-offset-6">Hero Block 2</a> | 
-				<a href="index-3.html" class="text-blue-800 underline underline-offset-6">Hero Block 3</a> | 
-				<a href="index-4.html" class="text-blue-800 underline underline-offset-6">Hero Block 4</a> | 
-				Hero Block 5</p>
-		</section>
-
-	</main>
+    </main>
 
 </body>
+
 </html>
