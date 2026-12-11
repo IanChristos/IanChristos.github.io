@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <!-- Ian Christos 83220 -->
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RY2C2TSJQH"></script>
     <script>
@@ -16,7 +17,7 @@
 
     <title>Ian Christos 83220 | Portfolio Website</title>
     <meta name="description"
-        content="Short, unique description of web page. Often used as the snippet shown in search results. About 120 characters is ideal.">
+        content="Explore Ian Christos's portfolio of frontend development projects, including responsive websites, layouts and web design.">
 
     <!-- Link to Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -154,16 +155,18 @@
     }
 
     .hero h1 {
-        @apply font-sans text-6xl md:text-7xl xl:text-8xl font-normal leading-[1.1] tracking-tight ;
-        overflow-wrap: anywhere;
-        white-space: pre-wrap;
-    }
+    @apply font-sans text-6xl md:text-7xl xl:text-8xl font-normal leading-[1.1] tracking-tight;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+}
 
     .hero h2 {
-        @apply mt-6 font-sans font-normal leading-snug text-2xl md:text-3xl lg:text-3xl xl:text-4xl;
-        overflow-wrap: anywhere;
-        white-space: pre-wrap;
-    }
+    @apply mt-6 font-sans font-normal leading-snug text-2xl md:text-3xl lg:text-3xl xl:text-4xl;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+}
 
     /* Buttons: links styled as buttons */
     .hero-buttons {
@@ -415,9 +418,10 @@
     .three-col-intro p,
     .three-col-card h3,
     .three-col-card p {
-        overflow-wrap: anywhere;
-        white-space: pre-wrap;
-    }
+        overflow-wrap: normal;
+        white-space: normal;
+        word-break: normal;
+}
 
 
     /* Badge: a short label above the H2. Its shape, weight and
@@ -560,7 +564,7 @@
      On each page, move it to that page's link. -->
     <nav class="site-nav bg-slate-900" aria-label="Main">
         <div class="site-nav-bar">
-            <a class="site-nav-logo flex items-center gap-3" href="../index.html" aria-label="Ian Christos">
+            <a class="site-nav-logo flex items-center gap-3" href="index.html" aria-label="Ian Christos">
                 <svg class="site-nav-logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"
                     aria-hidden="true">
                     <rect width="48" height="48" rx="11" fill="#172554" />
@@ -585,7 +589,7 @@
             <ul id="site-nav-menu" class="site-nav-menu bg-slate-900">
                 <li><a aria-current='page'
                         class='site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300'
-                        href='/dorset/projects-ui/project-home-checklist/resources/w-dark-home/'>HOME</a></li>
+                        href="index.html">HOME</a></li>
                 <li><a href="portfolio/index.html"
                         class="site-nav-link text-slate-300 hover:text-white aria-[current=page]:text-sky-300">PORTFOLIO</a>
                 </li>
@@ -646,11 +650,14 @@
 
             <div class="three-col-intro">
                 <h2 class="text-sky-300 font-normal">Recent projects</h2>
-                <p class="text-slate-200">Below you can see some examples of my recent work. Check out my complete
-                    portfolio of <a href="portfolio/index.html"
-                        class="text-sky-300 hover:text-sky-500 underline">frontend development</a> projects. Have a
-                    project you would like to discuss? <a href="contact/index.html"
-                        class="text-sky-300 hover:text-sky-500 underline">Let's make something great together!</a></p>
+                <p class="text-slate-200">
+                    Below you can see some examples of my recent work. Check out my complete portfolio of
+                    <a href="portfolio/index.html" class="text-sky-300 hover:text-sky-500 underline">frontend
+                        development</a>
+                    projects. Have a project you would like to discuss?
+                    <a href="contact/index.html" class="text-sky-300 hover:text-sky-500 underline">Let's make something
+                        great together!</a>
+                </p>
             </div>
 
 
@@ -737,8 +744,7 @@
                 <p class="site-footer-tagline text-slate-300 italic">Frontend Developer</p>
                 <nav class="site-footer-nav" aria-label="Footer">
                     <ul class="site-footer-links">
-                        <li><a class='site-footer-link text-sky-300 hover:text-sky-100'
-                                href='/dorset/projects-ui/project-home-checklist/resources/w-dark-home/'>Home</a></li>
+                        <li><a class='site-footer-link text-sky-300 hover:text-sky-100' href="index.html">Home</a></li>
                         <li><a href="portfolio/index.html"
                                 class="site-footer-link text-sky-300 hover:text-sky-100">Portfolio</a></li>
                         <li><a href="store/index.html"
