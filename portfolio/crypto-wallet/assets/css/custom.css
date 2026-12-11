@@ -1,0 +1,261 @@
+/* Ian Christos 83220 */
+
+body {
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Hero */
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 85vh;
+    padding: 40px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    background-image: url("../img/crypto-wallet-hero-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 1000px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 100px);
+    font-weight: 400;
+    margin: 0;
+}
+
+.hero h2 {
+    font-size: clamp(22px, 4vw, 42px);
+    font-weight: 400;
+    margin-top: 25px;
+}
+
+/* Our Mission section */
+
+.deckhead {
+    padding: 90px 25px;
+    background: white;
+    text-align: center;
+}
+
+.deckhead-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.deckhead .badge {
+    display: inline-block;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.deckhead h2 {
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.deckhead p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Browser-based wallet section */
+
+.wallet-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+    background: #172554;
+    color: white;
+}
+
+.wallet-text h2 {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.wallet-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.wallet-text ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.wallet-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .wallet-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+    }
+}
+
+/* Social Trading Platform */
+
+.trading-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+    background: #1e3a8a;
+    color: white;
+}
+
+.trading-text h2 {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.trading-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.trading-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .trading-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+    }
+}
+
+/* Crypto.com Review */
+
+.review-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+    background: #172554;
+    color: white;
+}
+
+.review-text h2 {
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.review-text p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.review-video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .review-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+    }
+}
+
+/* Three-column section */
+
+.features-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 80px 8%;
+    background: #1e3a8a;
+    color: white;
+}
+
+.feature-card {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-card i {
+    display: block;
+    font-size: 50px;
+    color: #93c5fd;
+    margin-bottom: 25px;
+}
+
+.feature-card h2 {
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.feature-card p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .features-section {
+        flex-direction: column;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+}
+
+.wallet-section h2,
+.trading-section h2,
+.review-section h2,
+.features-section h2 {
+    font-weight: 400;
+}
