@@ -1,0 +1,133 @@
+/* Ian Christos - Personal Brand Colour Palette */
+/* Colour palette selected from Color Hunt */
+
+:root {
+    --brand-dark: #091540;
+    --brand-primary: #1B2CC1;
+    --brand-accent: #7692FF;
+    --brand-light: #ABD2FA;
+    --brand-white: #FFFFFF;
+}
+
+/* Navigation colours */
+
+.site-nav,
+.site-nav-menu {
+    background-color: var(--brand-dark);
+}
+
+.site-nav-link {
+    color: var(--brand-light);
+}
+
+.site-nav-link:hover,
+.site-nav-link[aria-current="page"] {
+    color: var(--brand-accent);
+}
+
+.site-nav-button {
+    background-color: var(--brand-primary);
+    color: var(--brand-white);
+}
+
+.site-nav-button:hover {
+    background-color: var(--brand-light);
+    color: var(--brand-dark);
+}
+
+/* Hero section colours */
+
+.hero {
+    background: linear-gradient(135deg,
+            var(--brand-dark), #141E65);
+}
+
+.hero h1 {
+    color: var(--brand-white);
+}
+
+.hero h1 span {
+    color: var(--brand-accent);
+}
+
+.hero h2 {
+    color: var(--brand-light);
+}
+
+/* Primary button */
+
+.hero-button {
+    background-color: var(--brand-primary);
+    color: var(--brand-white);
+}
+
+.hero-button:hover {
+    background-color: var(--brand-light);
+    color: var(--brand-dark);
+}
+
+/* Secondary button */
+
+.hero-button-secondary {
+    background-color: transparent;
+    border-color: var(--brand-accent);
+    color: var(--brand-light);
+}
+
+.hero-button-secondary:hover {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-dark);
+}
+
+/* ===== Google Fonts ===== */
+
+/* Body text, navigation and buttons */
+body,
+button,
+input,
+textarea,
+select {
+    font-family: "Inter", sans-serif;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.site-footer-name {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/* ===== Custom 404 Page ===== */
+
+.error-page .hero {
+    background: var(--brand-dark);
+}
+
+.error-page .hero h1 {
+    color: var(--brand-accent);
+}
+
+.error-page .hero h2 {
+    color: var(--brand-light);
+    white-space: normal;
+}
+
+.error-page .site-footer-main,
+.error-page .site-footer-bottom {
+    background-color: var(--brand-dark);
+}
+
+.error-page .site-footer-link,
+.error-page .site-footer-social a {
+    color: var(--brand-light);
+}
+
+.error-page .site-footer-link:hover,
+.error-page .site-footer-social a:hover {
+    color: var(--brand-accent);
+}
